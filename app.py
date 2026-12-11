@@ -1,4 +1,73 @@
 import streamlit as st
+
+st.set_page_config(
+    page_title="BASA20 - Tusrdia | Baldera Santos y Asociados, SRL",
+    page_icon="⚖️",
+    layout="wide",
+)
+
+# Forzar tema claro limpio, fondo blanco/gris suave y texto negro de alto contraste
+st.markdown(
+    """
+    <style>
+        /* Fondo general claro y tipografía oscura legible */
+        .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+            background-color: #F8FAFC !important;
+            color: #111827 !important;
+        }
+
+        [data-testid="stSidebar"] {
+            background-color: #FFFFFF !important;
+            color: #111827 !important;
+            border-right: 1px solid #E5E7EB !important;
+        }
+
+        /* Títulos, textos, etiquetas y listas */
+        h1, h2, h3, h4, h5, h6, p, span, div, label, li, .stMarkdown {
+            color: #111827 !important;
+        }
+
+        /* Corregir alertas / avisos oscuros (st.info, st.warning, cajas personalizadas) */
+        [data-testid="stAlert"], div[role="alert"], .stAlert {
+            background-color: #EFF6FF !important;
+            color: #111827 !important;
+            border: 1px solid #93C5FD !important;
+        }
+
+        [data-testid="stAlert"] * {
+            color: #111827 !important;
+        }
+
+        /* Botones: fondo claro o azul visible con texto legible */
+        button, [data-testid="baseButton-secondary"], [data-testid="baseButton-primary"] {
+            background-color: #FFFFFF !important;
+            color: #111827 !important;
+            border: 1px solid #9CA3AF !important;
+            font-weight: 600 !important;
+        }
+
+        button:hover, [data-testid="baseButton-secondary"]:hover, [data-testid="baseButton-primary"]:hover {
+            background-color: #E5E7EB !important;
+            color: #000000 !important;
+            border-color: #4B5563 !important;
+        }
+
+        /* Tarjetas o contenedores de módulos */
+        [data-testid="stVerticalBlockBorderWrapper"], .element-container > div {
+            color: #111827 !important;
+        }
+
+        /* Inputs y selectbox en modo claro */
+        input, textarea, [data-baseweb="select"] > div {
+            background-color: #FFFFFF !important;
+            color: #111827 !important;
+            border-color: #CBD5E1 !important;
+        }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+import streamlit as st
 import numpy as np
 import pandas as pd
 import json
